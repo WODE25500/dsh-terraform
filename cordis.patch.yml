@@ -1,0 +1,6 @@
+# dsh-terraform bundle patch layer.
+#   pnpm dsh web --patch ./dsh-terraform/cordis.patch.yml
+
+- insert:
+    - id: terraform
+      name: './src/index.js'
