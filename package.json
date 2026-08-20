@@ -1,0 +1,34 @@
+{
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "cordis.patch.yml"
+                           }
+            },
+    "peerDependencies":  {
+                             "@deepseek-ai/cordis":  "*",
+                             "@deepseek-ai/dsh-tools":  "*"
+                         },
+    "description":  "Infrastructure as Code (Terraform) integration for DeepSeek Harness: plan/apply/diff, state inspection, output querying and resource listing.",
+    "type":  "module",
+    "version":  "0.1.0",
+    "files":  [
+                  "src",
+                  "skills",
+                  "docs",
+                  "README.md",
+                  "README.en.md"
+              ],
+    "name":  "dsh-terraform",
+    "main":  "src/index.js",
+    "license":  "MIT",
+    "keywords":  [
+                     "dsh",
+                     "deepseek-harness",
+                     "cordis",
+                     "plugin",
+                     "terraform",
+                     "iac",
+                     "infrastructure-as-code",
+                     "hashicorp"
+                 ]
+}
